@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendar 2023</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: yellow;
+      font-family: Arial, sans-serif;
+    }
+    table {
+      table-layout: fixed;
+      font-size: 0.9rem;
+    }
+    th, td {
+      width: 20%;
+      height: 50px;
+      text-align: right;
+      vertical-align: top;
+    }
+    th.week-col, td.week-col {
+      background-color: #e9ecef;
+      color: #495057;
+      font-weight: bold;
+      width: 30%;
+      text-align: center;
+    }
+    td.empty {
+      background-color: #f8f9fa;
+    }
+    td.holiday {
+      background-color: #fff4e6;
+      border: 2px solid #ffb84d;
+    }
+    td.holiday a {
+      display: block;
+      color: #d9534f;
+      font-weight: bold;
+      text-decoration: none;
+      height: 100%;
+      width: 100%;
+    }
+    caption {
+      caption-side: top;
+      font-size: 1.25rem;
+      font-weight: 600;
+      text-align: center;
+      padding: 10px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container my-4">
+    <h1 class="text-center mb-5">2023 PH Calendar</h1>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+    <!-- jan  -->
+
+<div class="col">
+    <div class="card shadow-sm">
+      <div class="card-body p-2">
+        <table class="table table-bordered text-center month-table">
+          <caption>January</caption>
+          <thead class="table-light">
+            <tr>
+              <th class="week-col">Week</th>
+              <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+              <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="week-col">1</td>
+              <td style="color:red;"><a href="https://en.wikipedia.org/wiki/New_Year%27s_Day">1</a></td>
+              <td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td>
+            </tr>
+            <tr>
+              <td class="week-col">2</td>
+              <td style="color:red;">8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td>
+            </tr>
+            <tr>
+              <td class="week-col">3</td>
+              <td style="color:red;">15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td>
+            </tr>
+            <tr>
+              <td class="week-col">4</td>
+              <td style="color:red;">22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td>
+            </tr>
+            <tr>
+              <td class="week-col">5</td>
+              <td style="color:red;">29</td><td>30</td><td>31</td>
+              <td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+ 
+ <!-- feb  -->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>February</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">5</td>
+            <td class="empty"></td><td class="empty"></td><td class="empty"></td>
+            <td>1</td><td>2</td><td>3</td><td>4</td>
+          </tr>
+          <tr>
+            <td class="week-col">6</td>
+            <td style="color:red;">5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td>
+          </tr>
+          <tr>
+            <td class="week-col">7</td>
+            <td style="color:red;">12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td>
+          </tr>
+          <tr>
+            <td class="week-col">8</td>
+            <td style="color:red;">19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td><a href="https://en.wikipedia.org/wiki/People_Power_Revolution">25</a></td>
+          </tr>
+          <tr>
+            <td class="week-col">9</td>
+            <td style="color:red;">26</td><td>27</td><td>28</td><td class="empty"></td><td class="empty"></td>
+            <td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<!-- March -->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>March</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">9</td>
+            <td class="empty"></td><td class="empty"></td><td class="empty"></td>
+            <td>1</td><td>2</td><td>3</td><td>4</td>
+          </tr>
+          <tr>
+            <td class="week-col">10</td>
+            <td style="color:red;">5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td>
+          </tr>
+          <tr>
+            <td class="week-col">11</td>
+            <td style="color:red;">12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td>
+          </tr>
+          <tr>
+            <td class="week-col">12</td>
+            <td style="color:red;">19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td>
+          </tr>
+          <tr>
+            <td class="week-col">13</td>
+            <td style="color:red;">26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td>
+            <td class="empty">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<!-- April-->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>April</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">14</td>
+            <td style="color:red;">&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
+            <td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td>
+          </tr>
+          <tr>
+            <td class="week-col">15</td>
+            <td style="color:red;">2</td><td>3</td><td>4</td><td>5</td><td><a href="https://en.wikipedia.org/wiki/Maundy_Thursday">6</a></td><td><a href="https://en.wikipedia.org/wiki/Good_Friday">7</a></td><td><a href="https://en.wikipedia.org/wiki/Holy_Saturday">8</a></td>
+          </tr>
+          <tr>
+            <td class="week-col">16</td>
+            <td style="color:red;"><a href="https://en.wikipedia.org/wiki/Easter">9</a></td><td><a href="https://en.wikipedia.org/wiki/Day_of_Valor">10</a></td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td>
+          </tr>
+          <tr>
+            <td class="week-col">17</td>
+            <td style="color:red;">16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td><a href="https://en.wikipedia.org/wiki/Eid_al-Fitr">22</a></td>
+          </tr>
+          <tr>
+            <td class="week-col">18</td>
+            <td style="color:red;">23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td>
+          </tr>
+          <tr>
+            <td class="week-col">19</td>
+            <td style="color:red;">30</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- May -->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>May</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">19</td>
+            <td style="color:red;">&nbsp;</td><td>1</td><td>2</td>
+            <td>3</td><td>4</td><td>5</td><td>6</td>
+          </tr>
+          <tr>
+            <td class="week-col">20</td>
+            <td style="color:red;">7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td>
+          </tr>
+          <tr>
+            <td class="week-col">21</td>
+            <td style="color:red;">14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td>
+          </tr>
+          <tr>
+            <td class="week-col">22</td>
+            <td style="color:red;">21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td>
+          </tr>
+          <tr>
+            <td class="week-col">23</td>
+            <td style="color:red;">28</td><td>29</td><td>30</td><td>31</td ><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+          <tr>
+            <td class="week-col"></td>
+            <td class="empty"></td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- jun -->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>Jun</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">23</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td>1</td><td>2</td><td>3</td>
+          </tr>
+          <tr>
+            <td class="week-col">24</td>
+            <td style="color:red;">4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td>
+          </tr>
+          <tr>
+            <td class="week-col">25</td>
+            <td style="color:red;">11</td><td><a href="https://en.wikipedia.org/wiki/Independence_Day_(Philippines)">12</a></td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td>
+          </tr>
+          <tr>
+            <td class="week-col">26</td>
+            <td style="color:red;">18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td>
+          </tr>
+          <tr>
+            <td class="week-col">27</td>
+            <td style="color:red;">25</td><td>26</td><td>27</td><td>28</td ><td><a href="https://en.wikipedia.org/wiki/Eid_al-Adha">29</a></td><td>30</td><td class="empty">&nbsp;</td>
+          </tr>
+          <tr>
+            <td class="week-col"></td>
+            <td class="empty"></td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!--JUL-->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>July</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">27</td>
+            <td style="color:red;">&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
+            <td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td>
+          </tr>
+          <tr>
+            <td class="week-col">28</td>
+            <td style="color:red;">2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td>
+          </tr>
+          <tr>
+            <td class="week-col">29</td>
+            <td style="color:red;">9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td>
+          </tr>
+          <tr>
+            <td class="week-col">30</td>
+            <td style="color:red;">16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td>
+          </tr>
+          <tr>
+            <td class="week-col">31</td>
+            <td style="color:red;">23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td>
+          </tr>
+          <tr>
+            <td class="week-col">32</td>
+            <td style="color:red;">30</td><td>31</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!--AUG-->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>August</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">32</td>
+            <td style="color:red;">&nbsp;</td><td>&nbsp;</td><td>1</td>
+            <td>2</td><td>3</td><td>4</td><td>5</td>
+          </tr>
+          <tr>
+            <td class="week-col">33</td>
+            <td style="color:red;">6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td>
+          </tr>
+          <tr>
+            <td class="week-col">34</td>
+            <td style="color:red;">13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td>
+          </tr>
+          <tr>
+            <td class="week-col">35</td>
+            <td style="color:red;">20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td>
+          </tr>
+          <tr>
+            <td class="week-col">36</td>
+            <td style="color:red;">27</td><td>29</td><td>30</td><td>31</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+          <tr>
+            <td class="week-col"></td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- september-->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>September</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">36</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td>1</td><td>2</td>
+          </tr>
+          <tr>
+            <td class="week-col">37</td>
+            <td style="color:red;">3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>7</td><td>9</td>
+          </tr>
+          <tr>
+            <td class="week-col">38</td>
+            <td style="color:red;">10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td>
+          </tr>
+          <tr>
+            <td class="week-col">39</td>
+            <td style="color:red;">17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td>
+          </tr>
+          <tr>
+            <td class="week-col">40</td>
+            <td style="color:red;">24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td>
+          </tr>
+          <tr>
+            <td class="week-col"></td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- october-->
+
+<div class="col">
+    <div class="card shadow-sm">
+      <div class="card-body p-2">
+        <table class="table table-bordered text-center month-table">
+          <caption>October</caption>
+          <thead class="table-light">
+            <tr>
+              <th class="week-col">Week</th>
+              <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+              <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="week-col">40</td>
+              <td style="color:red;">1</td>
+              <td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td>
+            </tr>
+            <tr>
+              <td class="week-col">41</td>
+              <td style="color:red;">8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td>
+            </tr>
+            <tr>
+              <td class="week-col">42</td>
+              <td style="color:red;">15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td>
+            </tr>
+            <tr>
+              <td class="week-col">43</td>
+              <td style="color:red;">22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td>
+            </tr>
+            <tr>
+              <td class="week-col">44</td>
+              <td style="color:red;">29</td><td>30</td><td>31</td>
+              <td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td>
+            </tr>
+            <tr>
+            <td class="week-col"></td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+<!-- November-->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>November</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">44</td>
+            <td class="empty"></td><td class="empty"></td><td class="empty"></td>
+            <td><a href="https://en.wikipedia.org/wiki/All_Saints%27_Day">1</a></td ><td><a href="https://en.wikipedia.org/wiki/All_Souls%27_Day">2</a></td><td>3</td><td>4</td>
+          </tr>
+          <tr>
+            <td class="week-col">45</td>
+            <td style="color:red;">5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td>
+          </tr>
+          <tr>
+            <td class="week-col">461</td>
+            <td style="color:red;">12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td>
+          </tr>
+          <tr>
+            <td class="week-col">47</td>
+            <td style="color:red;">19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td>
+          </tr>
+          <tr>
+            <td class="week-col">48</td>
+            <td style="color:red;">26</td><td><a href="https://en.wikipedia.org/wiki/Bonifacio_Day">27</a></td><td>28</td><td>29</td><td><a href="https://en.wikipedia.org/wiki/Bonifacio_Day">30</a></td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td>
+          </tr>
+          <tr>
+            <td class="week-col"></td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- DECEMBER-->
+
+<div class="col">
+  <div class="card shadow-sm">
+    <div class="card-body p-2">
+      <table class="table table-bordered text-center month-table">
+        <caption>December</caption>
+        <thead class="table-light">
+          <tr>
+            <th class="week-col">Week</th>
+            <th style="color:red;">Sun</th><th>Mon</th><th>Tue</th>
+            <th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="week-col">48</td>
+            <td style="color:red;">&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
+            <td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>2</td>
+          </tr>
+          <tr>
+            <td class="week-col">49</td>
+            <td style="color:red;">3</td><td>4</td><td>5</td><td>6</td><td>7</td><td><a href="https://en.wikipedia.org/wiki/Feast_of_the_Immaculate_Conception">8</a></td><td>9</td>
+          </tr>
+          <tr>
+            <td class="week-col">50</td>
+            <td style="color:red;">10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td>
+          </tr>
+          <tr>
+            <td class="week-col">51</td>
+            <td style="color:red;">17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td>
+          </tr>
+          <tr>
+            <td class="week-col">52</td>
+            <td style="color:red;"><a href="https://en.wikipedia.org/wiki/Christmas_Eve">24</a></td><td><a href="https://en.wikipedia.org/wiki/Christmas">25</a></td><td>26</td><td>27</td><td>28</td><td>29</td><td><a href="https://en.wikipedia.org/wiki/Rizal_Day">30</a></td>
+            
+          </tr>
+          <tr>
+            <td class="week-col"></td>
+            <td style="color:red;">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+            <td class="empty">&nbsp;</td><td class="empty">&nbsp;</td><td class="empty">&nbsp;</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+</body>
+</html>
